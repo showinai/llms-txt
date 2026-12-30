@@ -1,0 +1,53 @@
+{
+  "name": "llms-txt",
+  "version": "0.1.0",
+  "description": "Zero-dependency parser, spec linter, generator, and dead-link auditor for llms.txt and llms-full.txt (llmstxt.org specification).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "bin": {
+    "llms-txt": "./bin/llms-txt.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "types/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check bin/llms-txt.mjs src/index.mjs src/parser.mjs src/validator.mjs src/generator.mjs src/checker.mjs"
+  },
+  "keywords": [
+    "llms-txt",
+    "llms.txt",
+    "llms-full.txt",
+    "llmstxt",
+    "ai-seo",
+    "geo",
+    "markdown",
+    "linter",
+    "validator",
+    "cli"
+  ],
+  "author": "Lucas Vance <research@showinai.com>",
+  "license": "MIT",
+  "homepage": "https://www.showinai.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/showinai/llms-txt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/showinai/llms-txt/issues"
+  }
+}
