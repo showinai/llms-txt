@@ -1,6 +1,6 @@
-# llms-txt
+# llms-txt-validator
 
-Zero-dependency JavaScript/TypeScript parser, specification linter, generator, `llms-full.txt` compiler, and dead-link auditor for [`llms.txt`](https://llmstxt.org/) — maintained by **ShowInAI Research** ([showinai.com](https://www.showinai.com/)).
+Zero-dependency JavaScript/TypeScript parser, specification linter, generator, `llms-full.txt` compiler, and dead-link auditor for [`llms.txt`](https://llmstxt.org/) — maintained by **ShowInAI Research** ([llms-txt-validator web tool](https://www.showinai.com/tools/llms-txt-validator/)).
 
 ## Features
 
@@ -12,15 +12,15 @@ Zero-dependency JavaScript/TypeScript parser, specification linter, generator, `
 ## Installation
 
 ```bash
-npm install llms-txt
+npm install llms-txt-validator
 # or run CLI directly
-npx llms-txt --help
+npx llms-txt-validator --help
 ```
 
 ## Quick Start (ESM / TypeScript)
 
 ```js
-import { parseLlmsTxt, validateLlmsTxt, generateLlmsTxt, fetchAndValidate } from "llms-txt";
+import { parseLlmsTxt, validateLlmsTxt, generateLlmsTxt, fetchAndValidate } from "llms-txt-validator";
 
 const markdown = generateLlmsTxt({
   title: "Acme Docs",
@@ -46,20 +46,20 @@ const live = await fetchAndValidate("https://www.showinai.com/", { checkAllLinks
 
 ```bash
 # Scaffold a spec-compliant llms.txt
-npx llms-txt init --title "My Docs" --url "https://example.com" --out llms.txt
+npx llms-txt-validator init --title "My Docs" --url "https://example.com" --out llms.txt
 
 # Validate local file or live domain (strict mode fails on warnings)
-npx llms-txt validate ./llms.txt --strict
-npx llms-txt validate https://www.showinai.com/ --check-links
+npx llms-txt-validator validate ./llms.txt --strict
+npx llms-txt-validator validate https://www.showinai.com/ --check-links
 
 # Parse into structured JSON AST
-npx llms-txt parse ./llms.txt
+npx llms-txt-validator parse ./llms.txt
 
 # Build llms-full.txt from local Markdown/HTML documentation
-npx llms-txt build-full ./llms.txt --root ./public --base-url https://example.com --out llms-full.txt
+npx llms-txt-validator build-full ./llms.txt --root ./public --base-url https://example.com --out llms-full.txt
 ```
 
 ## Author & License
 
-Maintained by Lucas Vance (`research@showinai.com`), ShowInAI Research ([https://www.showinai.com/](https://www.showinai.com/)).  
+Maintained by Lucas Vance (`research@showinai.com`), ShowInAI Research ([https://www.showinai.com/tools/llms-txt-validator/](https://www.showinai.com/tools/llms-txt-validator/)).  
 Licensed under the [MIT License](./LICENSE).

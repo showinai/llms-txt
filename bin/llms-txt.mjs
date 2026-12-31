@@ -11,13 +11,13 @@ import {
   fetchAndValidate,
 } from "../src/index.mjs";
 
-const HELP = `llms-txt v${VERSION} — Parser, spec linter, generator & dead-link auditor for llms.txt
+const HELP = `llms-txt-validator v${VERSION} — Parser, spec linter, generator & dead-link auditor for llms.txt
 
 Usage:
-  llms-txt parse <file-or-url> [--json]
-  llms-txt validate <file-or-url> [--check-links] [--strict] [--json]
-  llms-txt init --title <name> --url <https://site> [--summary <text>] [--out llms.txt]
-  llms-txt build-full <llms.txt> --root <dir> [--base-url <https://site>] [--include-optional] [--out llms-full.txt]
+  llms-txt-validator parse <file-or-url> [--json]
+  llms-txt-validator validate <file-or-url> [--check-links] [--strict] [--json]
+  llms-txt-validator init --title <name> --url <https://site> [--summary <text>] [--out llms.txt]
+  llms-txt-validator build-full <llms.txt> --root <dir> [--base-url <https://site>] [--include-optional] [--out llms-full.txt]
 
 Options:
   -h, --help       Show this help text
@@ -171,7 +171,7 @@ async function main() {
     return;
   }
 
-  console.error(`Unknown command: ${cmd}\nRun 'llms-txt --help' for usage.`);
+  console.error(`Unknown command: ${cmd}\nRun 'llms-txt-validator --help' for usage.`);
   process.exitCode = 2;
 }
 

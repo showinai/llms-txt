@@ -1,5 +1,5 @@
 {
-  "name": "llms-txt",
+  "name": "llms-txt-validator",
   "version": "0.1.0",
   "description": "Zero-dependency parser, spec linter, generator, and dead-link auditor for llms.txt and llms-full.txt (llmstxt.org specification).",
   "type": "module",
@@ -12,7 +12,8 @@
     }
   },
   "bin": {
-    "llms-txt": "./bin/llms-txt.mjs"
+    "llms-txt-validator": "bin/llms-txt.mjs",
+    "llms-txt": "bin/llms-txt.mjs"
   },
   "files": [
     "bin/",
@@ -29,6 +30,7 @@
     "check": "node --check bin/llms-txt.mjs src/index.mjs src/parser.mjs src/validator.mjs src/generator.mjs src/checker.mjs"
   },
   "keywords": [
+    "llms-txt-validator",
     "llms-txt",
     "llms.txt",
     "llms-full.txt",
@@ -42,7 +44,7 @@
   ],
   "author": "Lucas Vance <research@showinai.com>",
   "license": "MIT",
-  "homepage": "https://www.showinai.com/",
+  "homepage": "https://www.showinai.com/tools/llms-txt-validator/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/showinai/llms-txt.git"
